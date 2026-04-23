@@ -16,7 +16,7 @@ export const Experience = () => {
     {
       role: 'Lead Full Stack Developer',
       company: 'AskEva',
-      period: 'Jan 2022 - Present',
+      period: 'Oct 2024 - Present',
       icon: <Building2 className="text-primary" size={24} />,
       highlights: [
         {
