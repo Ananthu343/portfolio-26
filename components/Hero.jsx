@@ -67,6 +67,7 @@ export const Hero = () => {
             <span className="text-sm text-gray-300 font-medium tracking-wide outfit-font uppercase">MERN Stack Developer</span>
           </motion.div>
 
+
           <motion.h1
             variants={itemVariants}
             className="text-5xl md:text-7xl lg:text-8xl font-bold outfit-font tracking-tight text-transparent bg-clip-text bg-gradient-to-br from-white via-gray-200 to-gray-500 pb-2"
