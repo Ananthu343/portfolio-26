@@ -5,7 +5,7 @@ import { FileText } from 'lucide-react';
 export const StickyResume = () => {
   return (
     <motion.a
-      href="/Ananthu Ap.pdf"
+      href="Ananthu Ap.pdf"
       download
       initial={{ opacity: 0, y: 50, scale: 0.8 }}
       animate={{ opacity: 1, y: 0, scale: 1 }}
