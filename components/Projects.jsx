@@ -29,6 +29,25 @@ const projects = [
       { label: 'State', value: 'Session & Redis Caching' },
       { label: 'Payments', value: 'Stripe API Webhooks' }
     ]
+  },
+  {
+    id: 'taskmanager',
+    title: 'Task Manager',
+    subtitle: 'Serverless Multi-Tenant Platform',
+    desc: 'A high-performance, multi-tenant task management platform engineered to demonstrate advanced backend capabilities and robust cloud architecture. It leverages an AWS Serverless data pipeline with SQS, Lambda, and Node.js workers to seamlessly offload heavy computational workloads. Paired with real-time WebSocket integrations, advanced PostgreSQL JSONB schema, and secure JWT-based data isolation.',
+    tech: ['React', 'Node.js', 'PostgreSQL', 'AWS Lambda', 'SQS', 'S3', 'RDS', 'EC2'],
+    githubUrls: [
+      { label: 'Client', url: 'https://github.com/Ananthu343/task-manager-client' },
+      { label: 'API', url: 'https://github.com/Ananthu343/task-manager-api' },
+      { label: 'Socket', url: 'https://github.com/Ananthu343/task-manager-socket' },
+      { label: 'Lambda', url: 'https://github.com/Ananthu343/task-manager-lambda' }
+    ],
+    liveUrl: "https://task-manager.in",
+    details: [
+      { label: 'Cloud Architecture', value: 'AWS Lambda, SQS & S3 & RDS & EC2' },
+      { label: 'Real-time', value: 'Socket.IO Live Updates' },
+      { label: 'Database', value: 'PostgreSQL & pg Pool' }
+    ]
   }
 ];
 
@@ -146,15 +165,23 @@ export const Projects = () => {
                           </div>
                         </div>
 
-                        <div className="flex items-center gap-4 mt-10">
+                        <div className="flex flex-wrap items-center gap-4 mt-10">
                           {project.liveUrl && (
                             <a href={project.liveUrl} target="_blank" rel="noreferrer" className="flex items-center gap-2 px-6 py-3 bg-white text-black font-semibold rounded-xl hover:bg-gray-200 transition-colors">
                               <ExternalLink size={18} /> Live Demo
                             </a>
                           )}
-                          <a href={project.githubUrl} className="flex items-center gap-2 px-6 py-3 bg-transparent border border-white/20 text-white font-semibold rounded-xl hover:bg-white/10 transition-colors">
-                            <Github size={18} /> Repository
-                          </a>
+                          {project.githubUrls ? (
+                            project.githubUrls.map((repo, idx) => (
+                              <a key={idx} href={repo.url} target="_blank" rel="noreferrer" className="flex items-center gap-2 px-4 py-3 bg-transparent border border-white/20 text-white font-semibold rounded-xl hover:bg-white/10 transition-colors text-sm">
+                                <Github size={18} /> {repo.label}
+                              </a>
+                            ))
+                          ) : (
+                            <a href={project.githubUrl} target="_blank" rel="noreferrer" className="flex items-center gap-2 px-6 py-3 bg-transparent border border-white/20 text-white font-semibold rounded-xl hover:bg-white/10 transition-colors">
+                              <Github size={18} /> Repository
+                            </a>
+                          )}
                         </div>
                       </motion.div>
                     </div>

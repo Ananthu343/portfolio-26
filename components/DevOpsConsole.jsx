@@ -100,7 +100,9 @@ export const DevOpsConsole = () => {
             <div className="flex flex-wrap gap-2 text-sm">
               <span className="bg-blue-500/10 text-blue-300 px-3 py-1 rounded border border-blue-500/20">AWS EC2</span>
               <span className="bg-blue-500/10 text-blue-300 px-3 py-1 rounded border border-blue-500/20">AWS Lambda</span>
+              <span className="bg-blue-500/10 text-blue-300 px-3 py-1 rounded border border-blue-500/20">AWS RDS</span>
               <span className="bg-blue-500/10 text-blue-300 px-3 py-1 rounded border border-blue-500/20">AWS S3</span>
+              <span className="bg-blue-500/10 text-blue-300 px-3 py-1 rounded border border-blue-500/20">AWS SQS</span>
               <span className="bg-blue-500/10 text-blue-300 px-3 py-1 rounded border border-blue-500/20">DigitalOcean</span>
               <span className="bg-blue-500/10 text-blue-300 px-3 py-1 rounded border border-blue-500/20">Firebase</span>
               <span className="bg-blue-500/10 text-blue-300 px-3 py-1 rounded border border-blue-500/20">Cloudinary</span>

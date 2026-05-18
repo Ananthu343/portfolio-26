@@ -1,4 +1,4 @@
-// File: D:\New folder\new webdesign\Portfolio\app\layout.jsx
+// File: C:\workaholic\portfolio-26\app\layout.jsx
 import * as entry from '../../../app/layout.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 

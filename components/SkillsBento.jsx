@@ -44,7 +44,7 @@ export const SkillsBento = () => {
         initial="hidden"
         whileInView="visible"
         viewport={{ once: true, margin: "-100px" }}
-        className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6 auto-rows-[250px]"
+        className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6 auto-rows-[minmax(250px,auto)]"
       >
         {/* Languages Card - spans 2 cols */}
         <motion.div variants={itemVariants} className="md:col-span-2 glass p-8 relative overflow-hidden group hover:border-primary/50 transition-colors">
@@ -92,6 +92,7 @@ export const SkillsBento = () => {
           <ul className="space-y-3 mt-4">
             <li className="text-gray-400 flex items-center gap-2">• Redux Toolkit</li>
             <li className="text-gray-400 flex items-center gap-2">• React Query</li>
+            <li className="text-gray-400 flex items-center gap-2">• PostgreSQL</li>
             <li className="text-gray-400 flex items-center gap-2">• Zustand</li>
           </ul>
         </motion.div>
@@ -102,8 +103,8 @@ export const SkillsBento = () => {
           <h3 className="text-xl font-bold text-white mb-2 outfit-font">UI Systems</h3>
           <ul className="space-y-3 mt-4">
             <li className="text-gray-400 flex items-center gap-2">• Tailwind CSS</li>
+            <li className="text-gray-400 flex items-center gap-2">• Material UI (MUI)</li>
             <li className="text-gray-400 flex items-center gap-2">• Shadcn UI</li>
-            <li className="text-gray-400 flex items-center gap-2">• Ant Design</li>
             <li className="text-gray-400 flex items-center gap-2">• Framer Motion</li>
           </ul>
         </motion.div>
@@ -121,6 +122,9 @@ export const SkillsBento = () => {
               <span className="text-xs bg-white/5 px-2 py-1 rounded text-red-300 border border-red-500/20">Redis</span>
               <span className="text-xs bg-white/5 px-2 py-1 rounded text-orange-400 border border-orange-500/20">RabbitMQ</span>
               <span className="text-xs bg-white/5 px-2 py-1 rounded text-purple-300 border border-purple-500/20">JWT Auth</span>
+              <span className="text-xs bg-white/5 px-2 py-1 rounded text-yellow-300 border border-yellow-500/20">AWS Lambda / SQS / S3 / RDS / EC2</span>
+              <span className="text-xs bg-white/5 px-2 py-1 rounded text-blue-300 border border-blue-500/20">GitHub Actions</span>
+              <span className="text-xs bg-white/5 px-2 py-1 rounded text-gray-300 border border-gray-500/20">Zod</span>
             </div>
           </div>
         </motion.div>
